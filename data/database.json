@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alicia",
+      "email": "alice@example.com"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Example",
+      "user_id": 1,
+      "description": "CLI test",
+      "due_date": "2026-12-31"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Build",
+      "project_id": 1,
+      "status": "in-progress",
+      "assigned_to": [
+        1
+      ]
+    }
+  ]
+}
